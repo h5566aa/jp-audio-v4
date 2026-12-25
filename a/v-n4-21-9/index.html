@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>N4 單字表　連濁</title><style>
+:root{--bg:#fff;--ink:#222;--sub:#666;--line:#e4e4e4;--on:#fff3cd;--blue:#2b6cb0;--green:#2e7d32}
+@media(prefers-color-scheme:dark){:root{--bg:#16181b;--ink:#eee;--sub:#aaa;--line:#333;--on:#4a3f16;--blue:#7ab3ec;--green:#81c784}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:18px/1.6 "Hiragino Sans","Noto Sans JP","Yu Gothic","Noto Sans TC",sans-serif;padding:16px 16px 210px;max-width:720px;margin:auto}
+h1{font-size:20px;margin:0 0 2px;color:var(--blue)}h2{font-size:18px;margin:26px 0 6px;color:var(--blue)}.s{color:var(--sub);font-size:14px;margin:0 0 12px}
+.v,.k{display:flex;gap:8px;flex-wrap:wrap}button{font:inherit;font-size:16px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}button[aria-pressed=true]{background:var(--blue);color:var(--bg);border-color:var(--blue)}
+ul{list-style:none;padding:0;margin:14px 0}li[data-i]{display:flex;gap:10px;padding:10px 8px;border-bottom:1px solid var(--line);border-radius:8px;cursor:pointer}li.on,h2.on{background:var(--on)}li b{flex:0 0 3em;font-size:15px;padding-top:8px;color:var(--sub);overflow-wrap:anywhere}.f b{color:var(--green)}.m b{color:var(--blue)}.w [lang]{font-size:24px}.mute{cursor:default}
+p{margin:0}[lang=ja]{word-break:auto-phrase;line-break:strict}rt{font-size:.55em;color:var(--sub)}ruby{line-height:2.1}.zh{color:var(--sub);font-size:15px}.nozh .zh,.noja li[data-i] p[lang]{visibility:hidden}.x,li.x[data-i]{display:none}.show .x{display:block}.show li.x[data-i]{display:flex}li>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}.bar>div{max-width:720px;margin:auto}.bar input{width:100%;height:28px;margin:0 0 6px}.bar button{flex:1 1 0;white-space:nowrap;padding:6px 4px}#p{flex:1.6 1 0;background:var(--blue);color:var(--bg);border-color:var(--blue)}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0;font-size:16px}summary{min-height:32px;cursor:pointer}img{max-width:100%;background:#fff;border-radius:8px;margin:8px 0}small{color:var(--sub);display:block;margin-top:16px}</style></head><body>
+<h1>N4 單字表　連濁</h1><p class="s">性質與狀態之1　形容詞接在別的詞後面</p><p class="s">點任何一句，就從那句開始播放。句子之間留了跟讀的時間，按「不留間隔」可以連續聽。</p>
+<div class="v"><button id="hz" aria-pressed="false">遮中文</button><button id="hj" aria-pressed="false">遮日文</button><button id="g" aria-pressed="false">不留間隔</button></div>
+<ul><li data-i="1" class="n w"><div><p lang="ja"><ruby>薄暗<rt>うすぐら</rt></ruby>い <small style="display:inline">[0、4]　</small></p><p class="zh">昏暗的</p></div></li><li data-i="2" class="n w"><div><p lang="ja"><ruby>青白<rt>あおじろ</rt></ruby>い <small style="display:inline">[4]　</small></p><p class="zh">蒼白的</p></div></li><li data-i="3" class="n w"><div><p lang="ja"><ruby>力強<rt>ちからづよ</rt></ruby>い <small style="display:inline">[5]　</small></p><p class="zh">有力的</p></div></li><li data-i="4" class="n w"><div><p lang="ja"><ruby>円高<rt>えんだか</rt></ruby> <small style="display:inline">[0]　</small></p><p class="zh">日圓升值</p></div></li><li data-i="5" class="n w"><div><p lang="ja"><ruby>気軽<rt>きがる</rt></ruby> <small style="display:inline">[0]　</small></p><p class="zh">輕鬆、不拘束</p></div></li><li data-i="6" class="n w"><div><p lang="ja"><ruby>身近<rt>みぢか</rt></ruby> <small style="display:inline">[0]　</small></p><p class="zh">身邊的</p></div></li><li data-i="7" class="n w"><div><p lang="ja"><ruby>物静<rt>ものしず</rt></ruby>か <small style="display:inline">[3]　</small></p><p class="zh">文靜的</p></div></li><li data-i="8" class="n w"><div><p lang="ja"><ruby>白黒<rt>しろくろ</rt></ruby> <small style="display:inline">[0、1]　</small></p><p class="zh">黑白</p></div></li></ul>
+<small>合成語音：AivisSpeech morioki　v-n4-21-9</small>
+<div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
+<audio id="a" preload="metadata" src="v-n4-21-9.mp3"></audio><script>const T=[[1,0.4,1.24],[2,2.24,2.93],[3,3.93,5.07],[4,6.21,6.92],[5,7.92,8.59],[6,9.59,10.4],[7,11.4,12.48],[8,13.56,14.4]];
+const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
+let c=0,one=false,gap=true,slow=false,last=null;
+const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};
+function mark(i){const e=by[T[i][0]];if(e===last)return;if(last)last.classList.remove('on');last=e||null;if(!e)return;e.classList.add('on');if(!a.paused&&e.offsetParent)e.scrollIntoView({block:'center',behavior:'smooth'})}
+function go(i){c=i;a.currentTime=T[i][1];mark(i);a.play()}
+function tick(){if(!a.paused){const t=a.currentTime;if(one&&t>=T[c][2]+.15)a.currentTime=T[c][1];else if(!one){c=at(t);if(!gap&&t>T[c][2]+.35&&c+1<T.length&&T[c+1][1]-t>.3)a.currentTime=T[c+1][1]-.05}mark(c);$('r').value=a.currentTime/(a.duration||1)*1000}}setInterval(tick,60);
+E.forEach(e=>{const i=T.findIndex(x=>x[0]==e.dataset.i);if(i>=0)e.onclick=()=>go(i)});
+$('p').onclick=()=>a.paused?a.play():a.pause();a.onplay=()=>$('p').textContent='暫停';a.onpause=()=>$('p').textContent='播放';
+$('b').onclick=()=>go(Math.max(0,a.currentTime>T[c][2]||a.currentTime-T[c][1]>1.2?c:c-1));
+const pr=(e,v)=>e.setAttribute('aria-pressed',v);
+$('o').onclick=e=>{one=!one;c=at(a.currentTime);pr(e.target,one)};
+$('x').onclick=e=>{slow=!slow;a.preservesPitch=true;a.playbackRate=a.defaultPlaybackRate=slow?.8:1;pr(e.target,slow)};
+if($('g'))$('g').onclick=e=>{gap=!gap;pr(e.target,!gap)};
+$('r').oninput=e=>{if(a.duration){a.currentTime=e.target.value/1000*a.duration;c=at(a.currentTime);mark(c)}};
+[['hz','nozh'],['hj','noja'],['hs','show']].forEach(([i,n])=>{if($(i))$(i).onclick=e=>pr(e.target,document.body.classList.toggle(n))});
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>pr(b,b.closest('section').classList.toggle('show')));</script></body></html>
